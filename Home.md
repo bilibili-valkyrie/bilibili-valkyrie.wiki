@@ -1,1 +1,1 @@
-Welcome to the bilibili-valkyrie wiki!
+欢迎来到哔哩哔哩 - 瓦尔基里项目 wiki 的首页！
