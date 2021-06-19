@@ -1,6 +1,6 @@
 # 创建接口（用户注册）  
 
-路径：`/api/users`
+路径：`/api/users`  
 方法：POST  
 内容：
 ```json
@@ -10,13 +10,39 @@
   "password": "fsfsf"
 }
 ```
+返回示例：  
+```json
+{
+  "username": "abcabc",  
+  "name": "fkkyou",  
+  "id": "safj;asfj"
+}
+```
 
 用户利用这个接口进行注册。其中，username一项被保证唯一性。
 
+# 登录接口
+
+路径：`/api/login`  
+方法：POST  
+内容：  
+```json
+{
+  "username": "abcabc",
+  "password": "fsfsf"
+}
+返回值：
+```json
+{
+  "token": "fff",
+  "username": "abcabc",
+  "name": "abcabc"
+}
+```
 
 ***
 
-以下接口需要在Authorization头中提供Token
+以下接口需要在Authorization头中提供Token，示例：`Authorization: Bearer sadfjkknvadfughaofnafnoiaisfiouf`
 
 # 查询接口
 
